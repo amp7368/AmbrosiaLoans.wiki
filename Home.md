@@ -15,7 +15,7 @@
 
 # Staff
 
-## [Loans Employee](https://github.com/amp7368/AmbrosiaLoans/wiki/Loans-Dealer)
+## [Loans Employee](https://github.com/amp7368/AmbrosiaLoans/wiki/Loans-Employee)
 
 Ambrosia Loans Staff in charge loans and investments
 They also can approve requests made with **/request ...**
